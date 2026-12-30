@@ -1,0 +1,36 @@
+name: 投稿一个交互案例
+description: 告诉我们在哪里操作，画面会怎样变化。
+title: "[投稿] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        这是一条公开投稿。请先[查重](https://github.com/EdgePatterns/submissions/issues)，避免提交个人信息、内部链接和密钥。维护者审核后决定是否收录。
+  - type: textarea
+    id: interaction
+    attributes:
+      label: 做什么操作，会看到什么？
+      description: 说清使用场景、触发动作和结果，方便别人试一遍。
+      placeholder: 在相册里长按照片，左右拖动时能预览相邻照片，松手后回到原来的位置。
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 在哪里看到的？
+      description: 可以填公开链接、产品和页面名，或写“自己的想法”。请注明原作者（如已知）。
+      placeholder: 自己的想法
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 还有哪些细节值得注意？
+      description: 可选。比如手机上的操作、动画节奏或异常时如何恢复。
+  - type: checkboxes
+    id: permission
+    attributes:
+      label: 公开前确认
+      options:
+        - label: 我有权公开所提交的内容，已移除个人信息和保密资料。
+          required: true

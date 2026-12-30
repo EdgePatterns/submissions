@@ -1,0 +1,36 @@
+name: Suggest an interaction
+description: Describe what you do and what changes on screen.
+title: "[Suggestion] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This post is public. [Check existing suggestions](https://github.com/EdgePatterns/submissions/issues) first. Omit personal data, private links and credentials. The maintainer reviews suggestions before publication on the site.
+  - type: textarea
+    id: interaction
+    attributes:
+      label: What do you do and what happens?
+      description: Give enough context for someone else to try it.
+      placeholder: In a photo album, hold a photo and drag sideways to preview its neighbors. Release to return to the original position.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Where did you see it?
+      description: Give a public link, product and screen name, or say it is your own idea. Credit the creator if known.
+      placeholder: My own idea
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Anything else worth noticing?
+      description: Optional. Mention touch controls, timing or how the interface handles mistakes.
+  - type: checkboxes
+    id: permission
+    attributes:
+      label: Before posting
+      options:
+        - label: I have the right to share this material and have removed personal and confidential information.
+          required: true
